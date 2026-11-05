@@ -116,3 +116,11 @@ freshie-fest/
     ├── Code.gs             # Google Apps Script Web App API for Google Sheets
     └── SETUP_GUIDE.md      # Detailed 3-minute Google deployment guide
 ```
+
+---
+
+## Prerequisites
+
+- Any modern web browser (camera access required on `scan.html` for QR scanning)
+- Python 3 or Node.js (`npx serve`) for local static preview
+- A Google account to host the Google Sheet + Apps Script backend (`backend/Code.gs`)
